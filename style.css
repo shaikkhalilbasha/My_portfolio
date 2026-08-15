@@ -1,0 +1,301 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* =========================
+   Navigation Bar
+   ========================= */
+
+header {
+    background-color: #12355b;
+    padding: 18px 8%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #ffd166;
+    transition: 0.3s;
+}
+
+/* =========================
+   Home Page
+   ========================= */
+
+.home {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.home-content {
+    max-width: 800px;
+}
+
+.home-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: #12355b;
+}
+
+.home-content h1 span {
+    color: #0077b6;
+}
+
+.home-content h2 {
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #0077b6;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #023e8a;
+    transition: 0.3s;
+}
+
+/* =========================
+   About Page
+   ========================= */
+
+.about {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.about h1 {
+    color: #12355b;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.about p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.details {
+    margin-top: 30px;
+    padding: 25px;
+    background-color: #eaf4fb;
+    border-left: 5px solid #0077b6;
+    border-radius: 5px;
+}
+
+.details h2 {
+    color: #12355b;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   Faculty Page
+   ========================= */
+
+.faculty {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.faculty > h1 {
+    color: #12355b;
+    margin-bottom: 30px;
+    font-size: 36px;
+}
+
+.faculty-card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    border-top: 5px solid #0077b6;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.faculty-card h2 {
+    color: #0077b6;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.faculty-card p {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   Contact Page
+   ========================= */
+
+.contact {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact h1 {
+    text-align: center;
+    color: #12355b;
+    margin-bottom: 15px;
+}
+
+.contact > p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* Form */
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #12355b;
+}
+
+form input,
+form textarea {
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccd6e0;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #0077b6;
+    box-shadow: 0 0 5px rgba(0, 119, 182, 0.2);
+}
+
+form button {
+    padding: 12px;
+    background-color: #0077b6;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #023e8a;
+    transition: 0.3s;
+}
+
+/* =========================
+   Footer
+   ========================= */
+
+footer {
+    background-color: #12355b;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+}
+
+/* =========================
+   Mobile Responsive Design
+   ========================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home-content h1 {
+        font-size: 32px;
+    }
+
+    .home-content h2 {
+        font-size: 22px;
+    }
+
+    .about,
+    .contact {
+        margin: 30px 15px;
+        padding: 25px;
+    }
+
+    .faculty {
+        margin: 30px 15px;
+    }
+
+    .faculty-card {
+        padding: 25px;
+    }
+}
